@@ -3,232 +3,823 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apex Dental Care Demo | Premium Dentistry in Navrangpura, Ahmedabad</title>
-    <meta name="description" content="Experience world-class dental care at Apex Dental Care Demo. Rated 4.9/5 stars. Located in Navrangpura, Ahmedabad. Book your appointment today.">
+    <title>Apex Dental Care | Modern Dental Clinic in Navrangpura, Ahmedabad</title>
+    <meta name="description" content="Experience pain-free, advanced dental care in Navrangpura, Ahmedabad. Rated 4.9★ by 142+ patients. Book your visit today.">
+    <meta property="og:title" content="Apex Dental Care | Premium Dentistry in Navrangpura">
+    <meta property="og:description" content="Expert dental care with state-of-the-art technology in Ahmedabad. Rated 4.9★.">
+    <meta property="og:type" content="website">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%230D9488'><path d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z'/></svg>">
+
+    <!-- Tailwind CSS CDN & Config -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <script>
         tailwind.config = {
             theme: {
                 extend: {
-                    fontFamily: {
-                        sans: ['Plus Jakarta Sans', 'sans-serif'],
-                    },
                     colors: {
-                        brand: {
-                            50: '#f0f9ff',
-                            100: '#e0f2fe',
-                            500: '#0ea5e9',
-                            600: '#0284c7',
-                            700: '#0369a1',
-                            900: '#0c4a6e',
+                        dental: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            900: '#134e4a',
+                            950: '#042f2e'
+                        },
+                        cream: {
+                            50: '#fafaf9',
+                            100: '#f5f5f4',
+                            200: '#e7e5e4'
                         }
+                    },
+                    fontFamily: {
+                        display: ['Outfit', 'sans-serif'],
+                        body: ['Plus Jakarta Sans', 'sans-serif']
                     }
                 }
             }
         }
     </script>
-    <style>
-        .glass-nav {
-            background: rgba(255, 255, 255, 0.8);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
-        }
-        .hero-gradient {
-            background: radial-gradient(circle at top right, #e0f2fe 0%, #ffffff 50%);
-        }
-    </style>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
-<body class="font-sans text-slate-900 bg-white selection:bg-brand-100 selection:text-brand-700">
+<body class="bg-cream-50 text-slate-800 font-body antialiased overflow-x-hidden selection:bg-dental-500 selection:text-white">
 
-    <!-- Sticky Navbar -->
-    <nav class="fixed top-0 w-full z-50 glass-nav">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-20">
-                <div class="flex items-center gap-2">
-                    <div class="bg-brand-600 p-2 rounded-lg">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
-                        </svg>
-                    </div>
-                    <span class="text-xl font-extrabold tracking-tight text-brand-900 leading-none">APEX<br><span class="text-brand-600 text-sm tracking-widest uppercase">Dental Care</span></span>
+    <!-- Sticky Glassmorphic Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-dental-600 flex items-center justify-center text-white shadow-lg shadow-dental-600/20 group-hover:scale-105 transition-transform">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                    </svg>
                 </div>
-                
-                <div class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
-                    <a href="#services" class="hover:text-brand-600 transition-colors">Services</a>
-                    <a href="#why-us" class="hover:text-brand-600 transition-colors">Why Us</a>
-                    <a href="#reviews" class="hover:text-brand-600 transition-colors">Reviews</a>
-                    <a href="#contact" class="bg-brand-600 text-white px-6 py-3 rounded-full hover:bg-brand-700 transition-all shadow-lg shadow-brand-200">Book Appointment</a>
+                <div>
+                    <span class="font-display font-bold text-lg tracking-tight text-slate-900 block leading-none">Apex Dental</span>
+                    <span class="text-xs text-dental-600 font-medium tracking-wider uppercase mt-1 block">Care • Navrangpura</span>
                 </div>
+            </a>
 
-                <div class="md:hidden">
-                    <button class="p-2 text-slate-600">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
-                        </svg>
-                    </button>
-                </div>
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                <a href="#services" class="hover:text-dental-600 transition-colors">Services</a>
+                <a href="#process" class="hover:text-dental-600 transition-colors">Why Us</a>
+                <a href="#reviews" class="hover:text-dental-600 transition-colors">Reviews</a>
+                <a href="#faq" class="hover:text-dental-600 transition-colors">FAQ</a>
+            </nav>
+
+            <!-- Action Button -->
+            <div class="hidden md:flex items-center gap-4">
+                <a href="#contact" class="bg-dental-600 hover:bg-dental-500 text-white font-medium px-5 py-2.5 rounded-xl shadow-lg shadow-dental-600/20 transition-all hover:scale-[1.02] active:scale-[0.98] text-sm">
+                    Book Visit
+                </a>
             </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" aria-label="Toggle Navigation Menu" class="md:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100 transition-colors focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
         </div>
-    </nav>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-100 shadow-xl py-6 px-6 transition-all">
+            <nav class="flex flex-col gap-4 text-base font-medium text-slate-700">
+                <a href="#services" class="mobile-link hover:text-dental-600 py-1 transition-colors">Services</a>
+                <a href="#process" class="mobile-link hover:text-dental-600 py-1 transition-colors">Why Us</a>
+                <a href="#reviews" class="mobile-link hover:text-dental-600 py-1 transition-colors">Reviews</a>
+                <a href="#faq" class="mobile-link hover:text-dental-600 py-1 transition-colors">FAQ</a>
+                <div class="pt-4 border-t border-slate-100">
+                    <a href="#contact" class="mobile-link block w-full text-center bg-dental-600 text-white font-medium py-3 rounded-xl shadow-md shadow-dental-600/20">
+                        Book Visit
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
 
     <!-- Hero Section -->
-    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 hero-gradient overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid lg:grid-cols-2 gap-12 items-center">
-                <div>
-                    <div class="inline-flex items-center gap-2 bg-brand-50 border border-brand-100 px-4 py-2 rounded-full mb-6">
-                        <span class="flex h-2 w-2 rounded-full bg-brand-600 animate-pulse"></span>
-                        <span class="text-brand-700 text-sm font-bold tracking-wide uppercase">Now Accepting New Patients</span>
+    <section class="relative pt-32 pb-20 md:pt-40 md:pb-32 overflow-hidden bg-gradient-to-b from-teal-50/50 via-cream-50 to-cream-50">
+        <!-- Background decorative elements -->
+        <div class="absolute top-0 right-0 -z-10 w-96 h-96 bg-dental-100 rounded-full blur-3xl opacity-50 transform translate-x-1/3 -translate-y-1/3"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Column -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Trust Pill -->
+                    <div class="inline-flex items-center gap-2 bg-white px-4 py-2 rounded-full shadow-sm border border-slate-200/60 mx-auto lg:mx-0">
+                        <div class="flex text-amber-400">
+                            ★★★★★
+                        </div>
+                        <span class="text-xs font-semibold text-slate-700">4.9/5 Rating (142+ Verified Reviews)</span>
                     </div>
-                    <h1 class="text-5xl lg:text-7xl font-extrabold text-slate-900 leading-[1.1] mb-6">
-                        A Brighter Smile Starts With <span class="text-brand-600">Precision Care.</span>
+
+                    <!-- Headline -->
+                    <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl text-slate-900 tracking-tight leading-[1.1]">
+                        Advanced Dental Care in <span class="text-dental-600 underline decoration-dental-200 underline-offset-8">Navrangpura</span>
                     </h1>
-                    <p class="text-lg text-slate-600 mb-10 max-w-lg leading-relaxed">
-                        Apex Dental Care Demo brings modern dentistry to Navrangpura. From routine cleanings to advanced implants, we prioritize your comfort and oral health.
+
+                    <!-- Subheadline -->
+                    <p class="text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        Experience painless, state-of-the-art dentistry tailored for your comfort right here in Ahmedabad. From routine cleanings to expert cosmetic smile makeovers.
                     </p>
-                    <div class="flex flex-col sm:flex-row gap-4">
-                        <a href="#contact" class="inline-flex justify-center items-center px-8 py-4 text-white bg-brand-600 rounded-2xl font-bold text-lg hover:bg-brand-700 transition-all shadow-xl shadow-brand-200 group">
-                            Schedule Visit
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 ml-2 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                            </svg>
+
+                    <!-- Dual CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                        <a href="#contact" class="w-full sm:w-auto bg-dental-600 hover:bg-dental-500 text-white font-semibold px-8 py-4 rounded-2xl shadow-xl shadow-dental-600/25 transition-all hover:scale-[1.02] active:scale-[0.98] text-center">
+                            Book Instant Consultation
                         </a>
-                        <a href="tel:" class="inline-flex justify-center items-center px-8 py-4 text-brand-700 bg-white border-2 border-brand-100 rounded-2xl font-bold text-lg hover:border-brand-600 transition-all">
-                            Call Clinic
+                        <a href="#services" class="w-full sm:w-auto bg-white hover:bg-slate-50 text-slate-700 font-semibold px-8 py-4 rounded-2xl border border-slate-200 transition-all text-center">
+                            Explore Services
                         </a>
+                    </div>
+
+                    <!-- Mini Stats -->
+                    <div class="grid grid-cols-3 gap-6 pt-8 border-t border-slate-200/60 max-w-lg mx-auto lg:mx-0">
+                        <div>
+                            <div class="font-display font-bold text-2xl text-slate-900">10+</div>
+                            <div class="text-xs text-slate-500 font-medium">Years Experience</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-2xl text-slate-900">5,000+</div>
+                            <div class="text-xs text-slate-500 font-medium">Smiles Restored</div>
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-2xl text-slate-900">100%</div>
+                            <div class="text-xs text-slate-500 font-medium">Pain-Free Focus</div>
+                        </div>
                     </div>
                 </div>
-                <div class="relative">
-                    <div class="absolute -top-20 -right-20 w-64 h-64 bg-brand-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob"></div>
-                    <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-blue-100 rounded-full mix-blend-multiply filter blur-3xl opacity-70 animate-blob animation-delay-2000"></div>
-                    <div class="relative bg-white p-4 rounded-[2.5rem] shadow-2xl rotate-2">
-                        <div class="bg-slate-100 rounded-[2rem] aspect-square flex items-center justify-center overflow-hidden">
-                            <!-- Placeholder for high-quality dental image -->
-                            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="w-48 h-48 text-brand-200">
-                                <path fill="currentColor" d="M44.7,-76.4C58.1,-69.2,69.2,-58.1,76.4,-44.7C83.7,-31.3,87.1,-15.7,85.6,-0.9C84,14,77.5,28,68.7,40.1C59.9,52.2,48.8,62.4,35.9,69.5C23,76.6,8.2,80.6,-6.6,78.7C-21.4,76.8,-36.2,69,-48.5,58.8C-60.8,48.6,-70.6,36,-76.8,21.7C-83,7.4,-85.6,-8.6,-81.4,-23.1C-77.2,-37.6,-66.2,-50.6,-53,-57.9C-39.8,-65.2,-24.4,-66.8,-9.6,-71.3C5.2,-75.8,20.4,-83.1,35.9,-83.6C51.4,-84.1,67.2,-77.8,44.7,-76.4Z" transform="translate(100 100)" />
-                            </svg>
-                            <div class="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
-                                <span class="text-brand-600 font-bold mb-2">Modern Technology</span>
-                                <p class="text-slate-500 text-sm">We use 3D Imaging & Laser Dentistry for painless treatments.</p>
+
+                <!-- Right Column - Interactive Preview Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative bg-white p-6 sm:p-8 rounded-3xl shadow-2xl shadow-slate-200/80 border border-slate-100">
+                        <div class="absolute -top-4 -right-4 bg-dental-500 text-white px-4 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase shadow-md">
+                            Open Today
+                        </div>
+
+                        <div class="flex items-center gap-4 mb-6 pb-6 border-b border-slate-100">
+                            <div class="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center text-dental-600">
+                                <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-lg text-slate-900">Clinic Hours & Availability</h3>
+                                <p class="text-xs text-slate-500">Navrangpura, Ahmedabad</p>
                             </div>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Trust Strip -->
-    <section class="bg-slate-900 py-10">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-wrap justify-center md:justify-between items-center gap-8">
-                <div class="flex items-center gap-4">
-                    <div class="flex -space-x-2">
-                        <div class="w-10 h-10 rounded-full bg-brand-500 border-2 border-slate-900 flex items-center justify-center text-white text-xs font-bold">JD</div>
-                        <div class="w-10 h-10 rounded-full bg-emerald-500 border-2 border-slate-900 flex items-center justify-center text-white text-xs font-bold">AS</div>
-                        <div class="w-10 h-10 rounded-full bg-orange-500 border-2 border-slate-900 flex items-center justify-center text-white text-xs font-bold">RK</div>
-                    </div>
-                    <div>
-                        <div class="flex items-center text-yellow-400">
-                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+                        <div class="space-y-4 mb-8">
+                            <div class="flex justify-between items-center text-sm py-2 border-b border-slate-50">
+                                <span class="text-slate-600 font-medium">Monday – Saturday</span>
+                                <span class="font-semibold text-slate-900">9:30 AM – 8:00 PM</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm py-2 border-b border-slate-50">
+                                <span class="text-slate-600 font-medium">Sunday</span>
+                                <span class="font-semibold text-dental-600">By Appointment Only</span>
+                            </div>
+                            <div class="flex justify-between items-center text-sm py-2">
+                                <span class="text-slate-600 font-medium">Emergency Care</span>
+                                <span class="inline-flex items-center gap-1.5 text-xs font-bold bg-emerald-50 text-emerald-700 px-2.5 py-1 rounded-full">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                                    Available
+                                </span>
+                            </div>
                         </div>
-                        <p class="text-white text-sm font-medium"><span class="text-brand-400">4.9/5</span> (142 Google Reviews)</p>
+
+                        <a href="#contact" class="block w-full text-center bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3.5 rounded-xl transition-all shadow-md text-sm">
+                            Reserve Time Slot
+                        </a>
                     </div>
                 </div>
-                <div class="h-8 w-[1px] bg-slate-700 hidden md:block"></div>
-                <div class="flex items-center gap-2 text-slate-400 text-sm font-semibold uppercase tracking-wider">
-                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-brand-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                    </svg>
-                    Navrangpura, Ahmedabad, Gujarat
-                </div>
+
             </div>
         </div>
     </section>
 
     <!-- Services Section -->
-    <section id="services" class="py-24 bg-slate-50">
+    <section id="services" class="py-24 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-brand-600 font-bold uppercase tracking-widest text-sm mb-4">Our Expertise</h2>
-                <p class="text-4xl font-extrabold text-slate-900 mb-6">Comprehensive Dental Solutions for Your Family</p>
-                <p class="text-slate-600">We offer a wide range of dental services using the latest technology to ensure you get the best results with minimal discomfort.</p>
+                <span class="text-dental-600 font-semibold text-xs tracking-widest uppercase bg-teal-50 px-3 py-1 rounded-full">Our Specialties</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-3 tracking-tight">
+                    Comprehensive Dental Solutions
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Advanced treatments delivered with absolute precision and comforting personal attention.
+                </p>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Services Grid (6 Cards) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
                 <!-- Service 1 -->
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition-all hover:-translate-y-1">
-                    <div class="w-14 h-14 bg-brand-50 rounded-2xl flex items-center justify-center text-brand-600 mb-6">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-                        </svg>
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 hover:border-dental-500/30 transition-all hover:shadow-xl hover:shadow-slate-100 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-100 text-dental-600 flex items-center justify-center mb-6 group-hover:bg-dental-600 group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Pain-Free Root Canal</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Advanced single-sitting root canal treatment utilizing rotary instruments to save natural teeth with zero discomfort.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">General Dentistry</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed mb-4">Routine checkups, cleanings, and fillings to keep your smile healthy and vibrant.</p>
-                    <a href="#" class="text-brand-600 font-bold text-sm flex items-center group">Learn More <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a>
+                    <div class="pt-6 mt-6 border-t border-slate-200/60">
+                        <button onclick="selectService('Root Canal Treatment')" class="inline-flex items-center gap-2 text-dental-600 font-semibold text-sm hover:text-dental-700 transition-colors">
+                            Select Service 
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Service 2 -->
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition-all hover:-translate-y-1">
-                    <div class="w-14 h-14 bg-brand-50 rounded-2xl flex items-center justify-center text-brand-600 mb-6">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                        </svg>
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 hover:border-dental-500/30 transition-all hover:shadow-xl hover:shadow-slate-100 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-100 text-dental-600 flex items-center justify-center mb-6 group-hover:bg-dental-600 group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Smile Design & Whitening</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Transform your confidence with professional laser teeth whitening, porcelain veneers, and custom smile makeovers.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Cosmetic Surgery</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed mb-4">Teeth whitening, veneers, and smile makeovers designed to boost your confidence.</p>
-                    <a href="#" class="text-brand-600 font-bold text-sm flex items-center group">Learn More <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a>
+                    <div class="pt-6 mt-6 border-t border-slate-200/60">
+                        <button onclick="selectService('Smile Design & Whitening')" class="inline-flex items-center gap-2 text-dental-600 font-semibold text-sm hover:text-dental-700 transition-colors">
+                            Select Service 
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Service 3 -->
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition-all hover:-translate-y-1">
-                    <div class="w-14 h-14 bg-brand-50 rounded-2xl flex items-center justify-center text-brand-600 mb-6">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
-                        </svg>
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 hover:border-dental-500/30 transition-all hover:shadow-xl hover:shadow-slate-100 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-100 text-dental-600 flex items-center justify-center mb-6 group-hover:bg-dental-600 group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Dental Implants</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Permanent, natural-looking replacement for missing teeth using top-tier titanium implants with lifetime durability.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Orthodontics</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed mb-4">Braces and clear aligners (Invisalign) to straighten teeth for all age groups.</p>
-                    <a href="#" class="text-brand-600 font-bold text-sm flex items-center group">Learn More <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a>
+                    <div class="pt-6 mt-6 border-t border-slate-200/60">
+                        <button onclick="selectService('Dental Implants')" class="inline-flex items-center gap-2 text-dental-600 font-semibold text-sm hover:text-dental-700 transition-colors">
+                            Select Service 
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
 
                 <!-- Service 4 -->
-                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 hover:shadow-xl transition-all hover:-translate-y-1">
-                    <div class="w-14 h-14 bg-brand-50 rounded-2xl flex items-center justify-center text-brand-600 mb-6">
-                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.183.244l-.28.19a2 2 0 00-.596.892L2.23 20.46a2 2 0 00.305 2.097 2 2 0 002.098.305l3.933-1.76a2 2 0 00.892-.597l.19-.28a2 2 0 00.244-1.183l-.136-1.933a6 6 0 01.517-3.86l.158-.318a6 6 0 013.86-.517l2.387.477a2 2 0 001.022-.547l1.76-1.76z" />
-                        </svg>
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 hover:border-dental-500/30 transition-all hover:shadow-xl hover:shadow-slate-100 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-100 text-dental-600 flex items-center justify-center mb-6 group-hover:bg-dental-600 group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Braces & Aligners</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Straighten your teeth seamlessly with conventional ceramic braces or invisible clear aligners for all age groups.
+                        </p>
                     </div>
-                    <h3 class="text-xl font-bold mb-3">Dental Implants</h3>
-                    <p class="text-slate-500 text-sm leading-relaxed mb-4">Permanent, natural-looking solutions for missing teeth using premium titanium implants.</p>
-                    <a href="#" class="text-brand-600 font-bold text-sm flex items-center group">Learn More <svg class="w-4 h-4 ml-1 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></a>
+                    <div class="pt-6 mt-6 border-t border-slate-200/60">
+                        <button onclick="selectService('Braces & Aligners')" class="inline-flex items-center gap-2 text-dental-600 font-semibold text-sm hover:text-dental-700 transition-colors">
+                            Select Service 
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
                 </div>
+
+                <!-- Service 5 -->
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 hover:border-dental-500/30 transition-all hover:shadow-xl hover:shadow-slate-100 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-100 text-dental-600 flex items-center justify-center mb-6 group-hover:bg-dental-600 group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Kids Dentistry</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Gentle, friendly pediatric dental care designed to make children feel completely safe and excited about oral hygiene.
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-200/60">
+                        <button onclick="selectService('Kids Dentistry')" class="inline-flex items-center gap-2 text-dental-600 font-semibold text-sm hover:text-dental-700 transition-colors">
+                            Select Service 
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 hover:border-dental-500/30 transition-all hover:shadow-xl hover:shadow-slate-100 group flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-teal-100 text-dental-600 flex items-center justify-center mb-6 group-hover:bg-dental-600 group-hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display font-bold text-xl text-slate-900 mb-2">Preventive Checkups</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            Comprehensive scaling, polishing, and oral cancer screenings to protect your long-term dental health.
+                        </p>
+                    </div>
+                    <div class="pt-6 mt-6 border-t border-slate-200/60">
+                        <button onclick="selectService('Preventive Checkups')" class="inline-flex items-center gap-2 text-dental-600 font-semibold text-sm hover:text-dental-700 transition-colors">
+                            Select Service 
+                            <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Why Choose Us -->
-    <section id="why-us" class="py-24 overflow-hidden">
+    <!-- Why Choose Us / Process Section -->
+    <section id="process" class="py-24 bg-cream-50 border-y border-slate-200/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col lg:flex-row gap-16 items-center">
-                <div class="lg:w-1/2 relative">
-                    <div class="bg-brand-600 rounded-[3rem] p-12 text-white relative z-10">
-                        <h3 class="text-3xl font-bold mb-8 italic">"Our mission is to provide the highest quality dental care in a stress-free environment."</h3>
-                        <div class="flex items-center gap-4">
-                            <div class="w-12 h-12 rounded-full bg-brand-400"></div>
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-dental-600 font-semibold text-xs tracking-widest uppercase bg-white px-3 py-1 rounded-full shadow-sm">Simple 3-Step Experience</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-3 tracking-tight">
+                    How Your Visit Works
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    We've redesigned our patient journey to be completely stress-free, transparent, and efficient.
+                </p>
+            </div>
+
+            <!-- Steps Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 relative">
+                    <div class="absolute -top-4 left-8 w-10 h-10 rounded-2xl bg-dental-600 text-white font-display font-bold flex items-center justify-center text-lg shadow-md">
+                        1
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mt-4 mb-3">Book Your Slot</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Choose your preferred time online or message us directly on WhatsApp in under 30 seconds.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 relative">
+                    <div class="absolute -top-4 left-8 w-10 h-10 rounded-2xl bg-dental-600 text-white font-display font-bold flex items-center justify-center text-lg shadow-md">
+                        2
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mt-4 mb-3">Expert Diagnosis</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Thorough digital examination and consultation with our experienced dental specialists in Navrangpura.
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl shadow-sm border border-slate-100 relative">
+                    <div class="absolute -top-4 left-8 w-10 h-10 rounded-2xl bg-dental-600 text-white font-display font-bold flex items-center justify-center text-lg shadow-md">
+                        3
+                    </div>
+                    <h3 class="font-display font-bold text-xl text-slate-900 mt-4 mb-3">Gentle Treatment</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Relax in our state-of-the-art clinic while we restore your healthy, confident smile painlessly.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Differentiators Banner -->
+            <div class="bg-dental-900 text-white rounded-3xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+                <div class="absolute right-0 bottom-0 opacity-10 transform translate-x-10 translate-y-10">
+                    <svg class="w-96 h-96" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+                    </svg>
+                </div>
+                <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-8 space-y-4">
+                        <span class="text-teal-300 font-semibold text-xs tracking-widest uppercase">The Apex Guarantee</span>
+                        <h3 class="font-display font-bold text-2xl sm:text-3xl text-white">Why Patients in Ahmedabad Trust Apex Dental Care</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+                            We combine uncompromising sterilization protocols, advanced painless technology, and transparent pricing. No hidden surprises—just exceptional dental wellness.
+                        </p>
+                    </div>
+                    <div class="lg:col-span-4 flex justify-lg-end">
+                        <a href="#contact" class="inline-block bg-dental-500 hover:bg-dental-400 text-white font-semibold px-8 py-4 rounded-2xl shadow-lg transition-all text-center">
+                            Schedule Your Visit
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 bg-amber-50 px-4 py-1.5 rounded-full border border-amber-200/60 mb-3">
+                    <div class="flex text-amber-400">★★★★★</div>
+                    <span class="text-xs font-bold text-amber-900">4.9 Star Google Rating</span>
+                </div>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 tracking-tight">
+                    Loved By 142+ Patients
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Read genuine feedback from patients who trusted us with their smiles.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Review 1 -->
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-4">★★★★★</div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+                            "Dr. Apex and the entire team in Navrangpura are phenomenal. I underwent a root canal and felt absolutely zero pain. Highly professional clinic!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200/60">
+                        <div class="w-10 h-10 rounded-full bg-dental-600 text-white font-bold flex items-center justify-center text-sm">
+                            RP
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-sm text-slate-900">Rajesh Patel</div>
+                            <div class="text-xs text-slate-500">Navrangpura Resident</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-4">★★★★★</div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+                            "The best dental clinic in Ahmedabad. Extremely clean, modern equipment, and very polite staff. Got my teeth whitening done here and I am thrilled."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200/60">
+                        <div class="w-10 h-10 rounded-full bg-dental-600 text-white font-bold flex items-center justify-center text-sm">
+                            PS
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-sm text-slate-900">Priya Shah</div>
+                            <div class="text-xs text-slate-500">Verified Patient</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-cream-50/60 p-8 rounded-3xl border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-amber-400 mb-4">★★★★★</div>
+                        <p class="text-slate-700 text-sm leading-relaxed italic mb-6">
+                            "Brought my 8-year-old daughter for her dental checkup. The pediatric care here is exceptional—they made her feel so comfortable. Thank you!"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-4 border-t border-slate-200/60">
+                        <div class="w-10 h-10 rounded-full bg-dental-600 text-white font-bold flex items-center justify-center text-sm">
+                            AM
+                        </div>
+                        <div>
+                            <div class="font-display font-bold text-sm text-slate-900">Ankit Mehta</div>
+                            <div class="text-xs text-slate-500">Ahmedabad</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-24 bg-cream-50 border-t border-slate-200/60">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-dental-600 font-semibold text-xs tracking-widest uppercase bg-white px-3 py-1 rounded-full shadow-sm">Got Questions?</span>
+                <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-3 tracking-tight">
+                    Frequently Asked Questions
+                </h2>
+                <p class="text-slate-600 mt-3 text-base">
+                    Everything you need to know before visiting Apex Dental Care.
+                </p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 focus:outline-none">
+                        <span class="font-display font-bold text-slate-900 text-base sm:text-lg">Are root canals painful at Apex Dental?</span>
+                        <span class="w-8 h-8 rounded-full bg-cream-100 flex items-center justify-center text-slate-700 font-bold shrink-faint transition-transform duration-300 faq-icon">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-slate-600 text-sm leading-relaxed">
+                        Not at all! We use modern local anesthesia and advanced rotary endodontics to ensure your root canal procedure is completely pain-free and often completed in just a single sitting.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 focus:outline-none">
+                        <span class="font-display font-bold text-slate-900 text-base sm:text-lg">How can I book an emergency appointment?</span>
+                        <span class="w-8 h-8 rounded-full bg-cream-100 flex items-center justify-center text-slate-700 font-bold shrink-faint transition-transform duration-300 faq-icon">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-slate-600 text-sm leading-relaxed">
+                        For dental emergencies such as severe toothaches or broken teeth, you can call us directly or use our instant booking form below. We prioritize emergency cases during working hours.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 focus:outline-none">
+                        <span class="font-display font-bold text-slate-900 text-base sm:text-lg">Where is the clinic located in Navrangpura?</span>
+                        <span class="w-8 h-8 rounded-full bg-cream-100 flex items-center justify-center text-slate-700 font-bold shrink-faint transition-transform duration-300 faq-icon">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-slate-600 text-sm leading-relaxed">
+                        We are conveniently located in Navrangpura, Ahmedabad, Gujarat with easy parking access and landmark directions available via Google Maps.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-white rounded-2xl border border-slate-200/80 overflow-hidden transition-all">
+                    <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex justify-between items-center gap-4 focus:outline-none">
+                        <span class="font-display font-bold text-slate-900 text-base sm:text-lg">What payment methods are accepted?</span>
+                        <span class="w-8 h-8 rounded-full bg-cream-100 flex items-center justify-center text-slate-700 font-bold shrink-faint transition-transform duration-300 faq-icon">+</span>
+                    </button>
+                    <div class="faq-content hidden px-6 pb-6 text-slate-600 text-sm leading-relaxed">
+                        We accept all major credit/debit cards, UPI payments, digital wallets, and cash. We also provide transparent upfront treatment estimates before starting any procedure.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Instant Booking Section -->
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <!-- Left Column: Info -->
+                <div class="lg:col-span-5 space-y-8">
+                    <div>
+                        <span class="text-dental-600 font-semibold text-xs tracking-widest uppercase bg-teal-50 px-3 py-1 rounded-full">Get In Touch</span>
+                        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-slate-900 mt-3 tracking-tight">
+                            Visit Our Clinic Today
+                        </h2>
+                        <p class="text-slate-600 mt-3 text-base">
+                            Ready for a healthier, brighter smile? Reach out to us or drop by our Navrangpura clinic.
+                        </p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- Address -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-teal-50 text-dental-600 flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
                             <div>
-                                <p class="font-bold">Chief Dental Surgeon</p>
-                                <p class="text-brand-200 text-sm">Apex Dental Care Demo</p>
+                                <h3 class="font-display font-bold text-slate-900 text-base">Location</h3>
+                                <p class="text-slate-600 text-sm mt-1">Navrangpura, Ahmedabad, Gujarat</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Apex+Dental+Care+Demo+Navrangpura,+Ahmedabad,+Gujarat" target="_blank" class="inline-flex items-center gap-1 text-dental-600 font-semibold text-sm mt-2 hover:underline">
+                                    Get Google Maps Directions &rarr;
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Hours -->
+                        <div class="flex items-start gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-teal-50 text-dental-600 flex items-center justify-center shrink-0">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-display font-bold text-slate-900 text-base">Working Hours</h3>
+                                <p class="text-slate-600 text-sm mt-1">Mon – Sat: 9:30 AM – 8:00 PM</p>
+                                <p class="text-slate-500 text-xs mt-0.5">Sunday: By Appointment</p>
                             </div>
                         </div>
                     </div>
-                    <div class="absolute -bottom-6 -right-6 w-full h-full border-2 border-brand-100 rounded-[3rem
+                </div>
+
+                <!-- Right Column: Booking Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-cream-50 p-8 sm:p-10 rounded-3xl border border-slate-200/80 shadow-xl relative">
+                        <div id="form-success-banner" class="hidden absolute inset-0 bg-white/95 backdrop-blur-sm rounded-3xl z-20 flex flex-col items-center justify-center text-center p-8">
+                            <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mb-4 text-2xl">
+                                ✓
+                            </div>
+                            <h3 class="font-display font-bold text-2xl text-slate-900 mb-2">Appointment Request Received!</h3>
+                            <p class="text-slate-600 text-sm max-w-md mb-6">
+                                Thank you, <span id="confirmed-name" class="font-semibold text-slate-900"></span>. We have scheduled your request for <span id="confirmed-service" class="font-semibold text-slate-900"></span> and will confirm via phone shortly.
+                            </p>
+                            <button onclick="resetForm()" class="bg-slate-900 text-white font-semibold px-6 py-2.5 rounded-xl text-sm">
+                                Book Another Appointment
+                            </button>
+                        </div>
+
+                        <form id="booking-form" onsubmit="handleBooking(event)" class="space-y-6">
+                            <h3 class="font-display font-bold text-xl text-slate-900 pb-2 border-b border-slate-200/60">
+                                Request an Appointment
+                            </h3>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Full Name *</label>
+                                    <input type="text" id="visitor-name" required placeholder="Enter your name" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-dental-500 transition-colors">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Phone Number *</label>
+                                    <input type="tel" id="visitor-phone" required placeholder="10-digit mobile number" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-dental-500 transition-colors">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Select Service *</label>
+                                <select id="visitor-service" required class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-dental-500 transition-colors">
+                                    <option value="" disabled selected>Choose a dental service</option>
+                                    <option value="Root Canal Treatment">Pain-Free Root Canal</option>
+                                    <option value="Smile Design & Whitening">Smile Design & Whitening</option>
+                                    <option value="Dental Implants">Dental Implants</option>
+                                    <option value="Braces & Aligners">Braces & Aligners</option>
+                                    <option value="Kids Dentistry">Kids Dentistry</option>
+                                    <option value="Preventive Checkups">Preventive Checkups</option>
+                                    <option value="General Consultation">General Consultation</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-2">Preferred Date & Notes</label>
+                                <textarea id="visitor-notes" rows="3" placeholder="Any specific symptoms or preferred timing?" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-dental-500 transition-colors"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-dental-600 hover:bg-dental-500 text-white font-semibold py-4 rounded-xl shadow-lg shadow-dental-600/20 transition-all text-sm">
+                                Confirm Appointment Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-16 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <div class="md:col-span-2 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-lg bg-dental-600 flex items-center justify-center text-white">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                            </svg>
+                        </div>
+                        <span class="font-display font-bold text-white text-lg tracking-tight">Apex Dental Care</span>
+                    </div>
+                    <p class="text-slate-400 text-sm max-w-sm leading-relaxed">
+                        Excellence in modern dentistry in Navrangpura, Ahmedabad. Dedicated to pain-free treatments and confident smiles.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#process" class="hover:text-white transition-colors">Why Choose Us</a></li>
+                        <li><a href="#reviews" class="hover:text-white transition-colors">Patient Reviews</a></li>
+                        <li><a href="#faq" class="hover:text-white transition-colors">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Working Hours</h4>
+                    <p class="text-sm text-slate-400">Mon – Sat: 9:30 AM – 8:00 PM</p>
+                    <p class="text-sm text-slate-400 mt-1">Sun: By Appointment</p>
+                    <div class="mt-4 pt-4 border-t border-slate-800">
+                        <span class="text-xs text-dental-500 font-semibold uppercase tracking-wider block">Website Redesign Preview</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 border-t border-slate-800 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>&copy; <span id="current-year"></span> Apex Dental Care, Navrangpura, Ahmedabad. All rights reserved.</p>
+                <p>Designed for conversion & mobile excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Quick-Action Bar (Mobile Friendly) -->
+    <div class="fixed bottom-6 right-6 z-40">
+        <a href="#contact" class="flex items-center gap-2 bg-dental-600 hover:bg-dental-500 text-white font-semibold px-5 py-3.5 rounded-full shadow-2xl shadow-dental-600/50 transition-all hover:scale-105 active:scale-95 text-sm">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+            </svg>
+            Book Visit
+        </a>
+    </div>
+
+    <!-- JavaScript Interactions -->
+    <script>
+        // Set current year in footer
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // FAQ Accordion
+        function toggleFaq(button) {
+            const content = button.nextElementSibling;
+            const icon = button.querySelector('.faq-icon');
+            
+            // Close other items
+            document.querySelectorAll('.faq-content').forEach(item => {
+                if (item !== content) {
+                    item.classList.add('hidden');
+                    item.previousElementSibling.querySelector('.faq-icon').textContent = '+';
+                    item.previousElementSibling.querySelector('.faq-icon').style.transform = 'rotate(0deg)';
+                }
+            });
+
+            content.classList.toggle('hidden');
+            if (!content.classList.contains('hidden')) {
+                icon.textContent = '-';
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                icon.textContent = '+';
+                icon.style.transform = 'rotate(0deg)';
+            }
+        }
+
+        // Service selector handler
+        function selectService(serviceName) {
+            const selectElement = document.getElementById('visitor-service');
+            if (selectElement) {
+                selectElement.value = serviceName;
+            }
+            const contactSection = document.getElementById('contact');
+            if (contactSection) {
+                contactSection.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+
+        // Booking form submission handler
+        function handleBooking(event) {
+            event.preventDefault();
+            const name = document.getElementById('visitor-name').value;
+            const service = document.getElementById('visitor-service').value;
+
+            document.getElementById('confirmed-name').textContent = name;
+            document.getElementById('confirmed-service').textContent = service;
+            document.getElementById('form-success-banner').classList.remove('hidden');
+        }
+
+        // Reset form handler
+        function resetForm() {
+            document.getElementById('booking-form').reset();
+            document.getElementById('form-success-banner').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
