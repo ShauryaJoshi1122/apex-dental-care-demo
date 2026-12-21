@@ -1,0 +1,38 @@
+{
+  "niche": "Dental Clinic",
+  "tone": "Professional, compassionate, and trustworthy",
+  "tagline": "Gentle dental care for a brighter smile",
+  "primary_hex": "#0f766e",
+  "secondary_hex": "#14b8a6",
+  "accent_hex": "#f59e0b",
+  "surface_hex": "#f8fafc",
+  "ink_hex": "#0f172a",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-2xl",
+  "shadow_style": "shadow-lg shadow-teal-950/5",
+  "brand_initials": "AD",
+  "services": [
+    {
+      "name": "Preventive Dentistry",
+      "short": "Routine check-ups, cleanings, and proactive oral health care.",
+      "benefit": "Maintain a healthy smile and prevent future dental issues."
+    },
+    {
+      "name": "Restorative Dentistry",
+      "short": "Fillings, crowns, and bridges to repair damaged teeth.",
+      "benefit": "Restore full function and natural appearance to your teeth."
+    },
+    {
+      "name": "Cosmetic Dentistry",
+      "short": "Teeth whitening and aesthetic treatments for an enhanced look.",
+      "benefit": "Boost your confidence with a brighter, radiant smile."
+    },
+    {
+      "name": "Orthodontics",
+      "short": "Aligners and braces tailored to straighten teeth effectively.",
+      "benefit": "Achieve a properly aligned bite and a harmonious smile."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}

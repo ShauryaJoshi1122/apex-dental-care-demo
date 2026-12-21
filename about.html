@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Apex Dental Care Demo</title>
+    <meta name="description" content="Learn about Apex Dental Care Demo in Navrangpura, Ahmedabad. Discover our mission for gentle dental care, our high hygiene standards, and our professional team.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="About Us | Apex Dental Care Demo">
+    <meta property="og:description" content="Dedicated to gentle dental care and professional excellence in Ahmedabad.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f766e',
+                        secondary: '#14b8a6',
+                        accent: '#f59e0b',
+                        surface: '#f8fafc',
+                        ink: '#0f172a',
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'brand': '1rem',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Apex Dental Care Demo", "address": {"@type": "PostalAddress", "streetAddress": "Navrangpura, Ahmedabad, Gujarat"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "142"}}</script>
+</head>
+<body class="bg-surface text-ink font-sans overflow-x-hidden">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-teal-900/5 shadow-sm">
+        <nav class="container mx-auto px-4 md:px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 group">
+                <div class="w-10 h-10 bg-primary rounded-xl flex items-center justify-center text-white font-heading font-bold text-xl shadow-lg shadow-teal-900/20 group-hover:scale-105 transition-transform">
+                    AD
+                </div>
+                <span class="font-heading font-bold text-xl tracking-tight text-primary">Apex Dental Care Demo</span>
+            </a>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="font-medium hover:text-secondary transition-colors">Home</a>
+                <a href="about.html" class="font-semibold text-primary relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-full after:h-0.5 after:bg-primary">About</a>
+                <a href="services.html" class="font-medium hover:text-secondary transition-colors">Services</a>
+                <a href="reviews.html" class="font-medium hover:text-secondary transition-colors">Reviews</a>
+                <a href="contact.html" class="font-medium hover:text-secondary transition-colors">Contact</a>
+                <a href="contact.html" class="bg-primary text-white px-6 py-2.5 rounded-full font-semibold hover:bg-secondary transition-all shadow-md active:scale-95">Book Visit</a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="menu-toggle" class="md:hidden p-2 text-primary" aria-label="Toggle Menu">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-full left-0 w-full bg-white border-b border-teal-900/5 shadow-xl transition-all duration-300 transform origin-top scale-y-0">
+            <div class="flex flex-col p-6 gap-4">
+                <a href="index.html" class="text-lg font-medium py-2">Home</a>
+                <a href="about.html" class="text-lg font-semibold text-primary py-2">About</a>
+                <a href="services.html" class="text-lg font-medium py-2">Services</a>
+                <a href="reviews.html" class="text-lg font-medium py-2">Reviews</a>
+                <a href="contact.html" class="text-lg font-medium py-2">Contact</a>
+                <a href="contact.html" class="bg-primary text-white text-center py-3 rounded-xl font-bold mt-2">Book Visit</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative py-20 lg:py-32 overflow-hidden">
+            <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-teal-50 via-surface to-surface"></div>
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="max-w-3xl">
+                    <span class="inline-block px-4 py-1.5 bg-secondary/10 text-secondary font-bold text-sm uppercase tracking-widest rounded-full mb-6">Our Story</span>
+                    <h1 class="font-heading text-4xl md:text-6xl font-bold text-ink mb-6 leading-tight">
+                        Gentle care for a <span class="text-primary">brighter smile</span> and a healthier life.
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-600 leading-relaxed mb-8">
+                        At Apex Dental Care Demo, we believe that every patient deserves a dental experience rooted in compassion, precision, and trust. Located in the heart of Navrangpura, we are dedicated to setting new benchmarks in modern dentistry.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission & Values -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="grid md:grid-cols-2 gap-12 lg:gap-20 items-center">
+                    <div class="relative reveal">
+                        <div class="aspect-[4/5] rounded-brand overflow-hidden shadow-2xl">
+                            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?q=80&w=2070&auto=format&fit=crop" alt="Modern dental office interior" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-6 -right-6 bg-accent p-8 rounded-brand shadow-xl hidden lg:block">
+                            <p class="text-white font-heading font-bold text-4xl">4.9/5</p>
+                            <p class="text-white/90 font-medium">Patient Satisfaction</p>
+                        </div>
+                    </div>
+                    <div class="reveal">
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold mb-6 text-ink">A Customer-First Approach</h2>
+                        <div class="space-y-6 text-slate-600 leading-relaxed">
+                            <p>
+                                Founded with a vision to redefine oral healthcare in Ahmedabad, Apex Dental Care Demo focuses on more than just treatments. We focus on people. From the moment you step into our clinic in Navrangpura, our goal is to make you feel heard, comfortable, and respected.
+                            </p>
+                            <p>
+                                We understand that dental visits can be intimidating. That's why we've designed our practice around a "gentle-first" philosophy, utilizing modern techniques to minimize discomfort and maximize results.
+                            </p>
+                            <div class="pt-4 grid grid-cols-2 gap-6">
+                                <div>
+                                    <p class="font-heading font-bold text-2xl text-primary mb-1">142+</p>
+                                    <p class="text-sm font-medium">Verified Reviews</p>
+                                </div>
+                                <div>
+                                    <p class="font-heading font-bold text-2xl text-primary mb-1">6 Days</p>
+                                    <p class="text-sm font-medium">Weekly Availability</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Standards Grid -->
+        <section class="py-24 bg-surface">
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                    <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Our Standards of Excellence</h2>
+                    <p class="text-slate-600">We uphold rigorous protocols to ensure every visit is safe, effective, and professional.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Standard 1 -->
+                    <div class="bg-white p-8 rounded-brand shadow-lg shadow-teal-950/5 reveal border border-teal-900/5">
+                        <div class="w-14 h-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl mb-3">Strict Hygiene</h3>
+                        <p class="text-slate-600 leading-relaxed">Multi-stage sterilization and rigorous clinical protocols to ensure a safe environment for every procedure.</p>
+                    </div>
+                    <!-- Standard 2 -->
+                    <div class="bg-white p-8 rounded-brand shadow-lg shadow-teal-950/5 reveal border border-teal-900/5">
+                        <div class="w-14 h-14 bg-secondary/10 rounded-2xl flex items-center justify-center text-secondary mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a2 2 0 00-1.96 1.414l-.727 2.903a2 2 0 01-2.11 1.442L10 20l-1.222-.221a2 2 0 01-2.11-1.442l-.727-2.903a2 2 0 00-1.96-1.414l-2.387.477a2 2 0 00-1.022.547l-.371.371a2 2 0 01-2.828 0l-.371-.371a2 2 0 00-1.022-.547l-2.387-.477a2 2 0 00-1.96 1.414l-.727 2.903a2 2 0 01-2.11 1.442L2 20"></path></svg>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl mb-3">Modern Craftsmanship</h3>
+                        <p class="text-slate-600 leading-relaxed">Combining clinical precision with aesthetic artistry to deliver results that look and feel natural.</p>
+                    </div>
+                    <!-- Standard 3 -->
+                    <div class="bg-white p-8 rounded-brand shadow-lg shadow-teal-950/5 reveal border border-teal-900/5">
+                        <div class="w-14 h-14 bg-accent/10 rounded-2xl flex items-center justify-center text-accent mb-6">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl mb-3">Advanced Tech</h3>
+                        <p class="text-slate-600 leading-relaxed">Utilization of high-precision diagnostic tools to ensure accurate assessments and efficient treatment plans.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Team & Facility Overview -->
+        <section class="py-24 bg-white">
+            <div class="container mx-auto px-4 md:px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6 reveal">
+                    <div class="max-w-2xl">
+                        <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Our Professional Team</h2>
+                        <p class="text-slate-600">Guided by clinical expertise and a passion for patient care.</p>
+                    </div>
+                </div>
+                
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Team Card 1 -->
+                    <div class="group reveal">
+                        <div class="aspect-square rounded-brand overflow-hidden mb-6 shadow-md relative">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=2070&auto=format&fit=crop" alt="Lead Specialist" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        </div>
+                        <h4 class="font-heading font-bold text-xl">Lead Specialist</h4>
+                        <p class="text-secondary font-medium uppercase text-xs tracking-widest mt-1">Clinical Director</p>
+                    </div>
+                    <!-- Team Card 2 -->
+                    <div class="group reveal" style="transition-delay: 100ms;">
+                        <div class="aspect-square rounded-brand overflow-hidden mb-6 shadow-md relative">
+                            <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?q=80&w=1974&auto=format&fit=crop" alt="Client Care Team" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        </div>
+                        <h4 class="font-heading font-bold text-xl">Client Care Team</h4>
+                        <p class="text-secondary font-medium uppercase text-xs tracking-widest mt-1">Patient Coordination</p>
+                    </div>
+                    <!-- Team Card 3 -->
+                    <div class="group reveal" style="transition-delay: 200ms;">
+                        <div class="aspect-square rounded-brand overflow-hidden mb-6 shadow-md relative">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?q=80&w=2070&auto=format&fit=crop" alt="Operations Team" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            <div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                        </div>
+                        <h4 class="font-heading font-bold text-xl">Operations Lead</h4>
+                        <p class="text-secondary font-medium uppercase text-xs tracking-widest mt-1">Facility Management</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="py-20 bg-primary relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2"></div>
+            <div class="container mx-auto px-4 md:px-6 relative z-10 text-center">
+                <h2 class="font-heading text-3xl md:text-5xl font-bold text-white mb-8">Ready to experience better dental care?</h2>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <a href="services.html" class="bg-white text-primary px-8 py-4 rounded-full font-bold hover:bg-slate-100 transition-all shadow-xl">Explore Services</a>
+                    <a href="contact.html" class="bg-accent text-white px-8 py-4 rounded-full font-bold hover:brightness-110 transition-all shadow-xl">Schedule Consultation</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-ink text-white pt-20 pb-10">
+        <div class="container mx-auto px-4 md:px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div class="space-y-6">
+                    <div class="flex items-center gap-2">
+                        <div class="w-8 h-8 bg-primary rounded-lg flex items-center justify-center text-white font-heading font-bold">AD</div>
+                        <span class="font-heading font-bold text-lg">Apex Dental Care Demo</span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">
+                        Gentle dental care for a brighter smile. Providing professional and compassionate oral health services in Ahmedabad.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-4 text-slate-400">
+                        <li><a href="index.html" class="hover:text-secondary transition-colors">Home</a></li>
+                        <li><a href="about.html" class="hover:text-secondary transition-colors text-white">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-secondary transition-colors">Our Services</a></li>
+                        <li><a href="reviews.html" class="hover:text-secondary transition-colors">Patient Reviews</a></li>
+                        <li><a href="contact.html" class="hover:text-secondary transition-colors">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Location</h4>
+                    <address class="not-italic text-slate-400 space-y-4">
+                        <p>Navrangpura, Ahmedabad,<br>Gujarat, India</p>
+                        <p class="mt-4">
+                            <span class="block text-white font-medium">Business Hours:</span>
+                            Mon - Sat: By Appointment<br>Call for Hours
+                        </p>
+                    </address>
+                </div>
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-6">Get in Touch</h4>
+                    <p class="text-slate-400 mb-6">Have questions? Reach out to our team today.</p>
+                    <a href="contact.html" class="inline-block bg-primary/20 text-primary border border-primary/30 px-6 py-2 rounded-full font-semibold hover:bg-primary hover:text-white transition-all">Contact Us</a>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-slate-500 text-sm">
+                <p>&copy; 2024 Apex Dental Care Demo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp (Links to contact since phone is missing) -->
+    <a href="contact.html" class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform active:scale-95 group" aria-label="Chat on WhatsApp">
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.658 1.43 5.63 1.432h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span class="absolute right-full mr-4 bg-white text-ink px-3 py-1 rounded-lg text-sm font-bold shadow-xl opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap pointer-events-none">Chat with us</span>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        let isMenuOpen = false;
+
+        menuToggle.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove('hidden');
+                setTimeout(() => {
+                    mobileMenu.classList.remove('scale-y-0');
+                }, 10);
+            } else {
+                mobileMenu.classList.add('scale-y-0');
+                setTimeout(() => {
+                    mobileMenu.classList.add('hidden');
+                }, 300);
+            }
+        });
+
+        // Intersection Observer for Scroll Reveals
+        const revealCallback = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        };
+
+        const revealObserver = new IntersectionObserver(revealCallback, {
+            threshold: 0.1
+        });
+
+        document.querySelectorAll('.reveal').forEach(el => {
+            revealObserver.observe(el);
+        });
+    </script>
+</body>
+</html>

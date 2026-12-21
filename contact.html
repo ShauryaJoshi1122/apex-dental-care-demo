@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Booking | Apex Dental Care Demo</title>
+  <meta name="description" content="Get in touch or book an appointment at Apex Dental Care Demo in Navrangpura, Ahmedabad, Gujarat. Gentle dental care for a brighter smile.">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Contact & Booking | Apex Dental Care Demo">
+  <meta property="og:description" content="Schedule your appointment or visit our dental clinic in Navrangpura, Ahmedabad.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="contact.html">
+
+  <!-- JSON-LD LocalBusiness Schema -->
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Apex Dental Care Demo", "address": {"@type": "PostalAddress", "streetAddress": "Navrangpura, Ahmedabad, Gujarat"}, "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "142"}}</script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN & Custom Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f766e',
+            secondary: '#14b8a6',
+            accent: '#f59e0b',
+            surface: '#f8fafc',
+            ink: '#0f172a',
+          },
+          fontFamily: {
+            heading: ['Outfit', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          borderRadius: {
+            '2xl': '1rem',
+          },
+          boxShadow: {
+            'lg': '0 10px 25px -5px rgba(15, 118, 110, 0.08), 0 8px 10px -6px rgba(15, 118, 110, 0.08)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .scroll-reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .scroll-reveal.hidden-element {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+  </style>
+</head>
+<body class="bg-surface text-ink font-sans antialiased overflow-x-hidden selection:bg-secondary/20 selection:text-primary">
+
+  <!-- HEADER / NAVIGATION -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-2xl bg-primary text-white flex items-center justify-center font-heading font-bold text-lg shadow-md group-hover:scale-105 transition-transform">
+          AD
+        </div>
+        <div class="flex flex-col">
+          <span class="font-heading font-bold text-lg text-ink tracking-tight leading-none">Apex Dental Care</span>
+          <span class="text-xs text-slate-500 font-medium mt-1">Navrangpura, Ahmedabad</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden md:flex items-center gap-1 bg-surface p-1.5 rounded-2xl border border-slate-200/60">
+        <a href="index.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-primary hover:bg-white transition-all">Home</a>
+        <a href="about.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-primary hover:bg-white transition-all">About</a>
+        <a href="services.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-primary hover:bg-white transition-all">Services</a>
+        <a href="reviews.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-slate-600 hover:text-primary hover:bg-white transition-all">Reviews</a>
+        <a href="contact.html" class="px-4 py-2 rounded-xl text-sm font-semibold text-white bg-primary shadow-sm transition-all">Contact</a>
+      </nav>
+
+      <!-- Header CTA Buttons -->
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="contact.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-2xl text-sm font-bold text-white bg-gradient-to-r from-primary to-secondary shadow-lg shadow-teal-950/5 hover:opacity-95 active:scale-95 transition-all">
+          Book Visit
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger Menu Toggle Button -->
+      <button id="mobile-menu-btn" aria-label="Toggle navigation menu" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:bg-surface focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+
+    </div>
+
+    <!-- Mobile Slide-down Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-100 px-6 py-6 space-y-4 shadow-xl">
+      <nav class="flex flex-col space-y-2">
+        <a href="index.html" class="px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-surface transition-all">Home</a>
+        <a href="about.html" class="px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-surface transition-all">About Us</a>
+        <a href="services.html" class="px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-surface transition-all">Services</a>
+        <a href="reviews.html" class="px-4 py-3 rounded-xl text-base font-semibold text-slate-700 hover:bg-surface transition-all">Reviews</a>
+        <a href="contact.html" class="px-4 py-3 rounded-xl text-base font-semibold text-white bg-primary transition-all">Contact & Booking</a>
+      </nav>
+      <div class="pt-2 border-t border-slate-100">
+        <a href="contact.html" class="w-full text-center block py-3 rounded-xl font-bold text-white bg-gradient-to-r from-primary to-secondary shadow-md">
+          Book Visit Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main>
+
+    <!-- Page Header Banner -->
+    <section class="bg-gradient-to-b from-teal-50/50 to-surface py-16 border-b border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-100/60 text-primary text-xs font-bold uppercase tracking-wider mb-4">
+          <span>Apex Dental Care Demo</span>
+        </div>
+        <h1 class="text-4xl sm:text-5xl font-heading font-extrabold text-ink tracking-tight mb-4">
+          Contact & Booking
+        </h1>
+        <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+          Gentle dental care for a brighter smile. Schedule your appointment or reach out to our clinic in Navrangpura, Ahmedabad today.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact & Booking Interactive Section -->
+    <section class="py-16 sm:py-24">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Left Column: Quick Action Cards & Map -->
+          <div class="lg:col-span-5 space-y-8 scroll-reveal">
+            
+            <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-lg shadow-teal-950/5 border border-slate-100 space-y-6">
+              <h2 class="text-2xl font-heading font-bold text-ink">Clinic Information</h2>
+              
+              <div class="space-y-4">
+                <!-- Address Card -->
+                <div class="flex items-start gap-4 p-4 rounded-xl bg-surface border border-slate-100">
+                  <div class="w-10 h-10 rounded-xl bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                  </div>
+                  <div>
+                    <h3 class="font-heading font-bold text-ink text-sm">Location</h3>
+                    <p class="text-slate-600 text-sm mt-0.5">Navrangpura, Ahmedabad, Gujarat</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Apex%20Dental%20Care%20Demo%20Navrangpura%2C%20Ahmedabad%2C%20Gujarat" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-xs font-bold text-primary hover:text-secondary mt-2">
+                      <span>Open in Google Maps</span>
+                      <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Business Hours Card -->
+                <div class="flex items-start gap-4 p-4 rounded-xl bg-surface border border-slate-100">
+                  <div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                  </div>
+                  <div>
+                    <h3 class="font-heading font-bold text-ink text-sm">Business Hours</h3>
+                    <p class="text-slate-600 text-sm mt-0.5">Mon - Sat: By Appointment / Call for Hours</p>
+                  </div>
+                </div>
+
+                <!-- Rating & Reputation Card -->
+                <div class="flex items-center gap-4 p-4 rounded-xl bg-surface border border-slate-100">
+                  <div class="w-10 h-10 rounded-xl bg-amber-500/10 text-amber-500 flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  </div>
+                  <div>
+                    <h3 class="font-heading font-bold text-ink text-sm">Rated 4.9 / 5.0</h3>
+                    <p class="text-slate-600 text-xs mt-0.5">Based on 142 verified patient reviews</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Google Maps Embed Container -->
+            <div class="bg-white rounded-2xl p-4 shadow-lg shadow-teal-950/5 border border-slate-100 overflow-hidden">
+              <div class="w-full h-72 rounded-xl overflow-hidden border border-slate-100">
+                <iframe 
+                  title="Apex Dental Care Demo Location Map"
+                  src="https://maps.google.com/maps?q=Apex%20Dental%20Care%20Demo%20Navrangpura%2C%20Ahmedabad%2C%20Gujarat&output=embed" 
+                  class="w-full h-full border-0" 
+                  allowfullscreen="" 
+                  loading="lazy" 
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Interactive Booking / Inquiry Form -->
+          <div class="lg:col-span-7 scroll-reveal">
+            <div class="bg-white rounded-2xl p-8 sm:p-10 shadow-lg shadow-teal-950/5 border border-slate-100 relative">
+              
+              <div class="mb-8">
+                <h2 class="text-2xl sm:text-3xl font-heading font-bold text-ink">Schedule an Appointment</h2>
+                <p class="text-slate-600 text-sm mt-1">Fill out the form below and our team will confirm your booking details.</p>
+              </div>
+
+              <!-- Booking Form -->
+              <form id="booking-form" class="space-y-6">
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <!-- Full Name -->
+                  <div>
+                    <label for="fullName" class="block text-sm font-bold text-ink mb-2">Full Name <span class="text-accent">*</span></label>
+                    <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name" 
+                      class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-surface text-ink focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm">
+                    <span class="error-msg text-xs text-rose-600 mt-1 hidden">Please enter your full name.</span>
+                  </div>
+
+                  <!-- Phone Number -->
+                  <div>
+                    <label for="phone" class="block text-sm font-bold text-ink mb-2">Phone Number <span class="text-accent">*</span></label>
+                    <input type="tel" id="phone" name="phone" required placeholder="10-digit mobile number" 
+                      class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-surface text-ink focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm">
+                    <span class="error-msg text-xs text-rose-600 mt-1 hidden">Please enter a valid phone number.</span>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <!-- Service Dropdown -->
+                  <div>
+                    <label for="service" class="block text-sm font-bold text-ink mb-2">Select Service <span class="text-accent">*</span></label>
+                    <select id="service" name="service" required 
+                      class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-surface text-ink focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm">
+                      <option value="" disabled selected>Select a dental service</option>
+                      <option value="Preventive Dentistry">Preventive Dentistry</option>
+                      <option value="Restorative Dentistry">Restorative Dentistry</option>
+                      <option value="Cosmetic Dentistry">Cosmetic Dentistry</option>
+                      <option value="Orthodontics">Orthodontics</option>
+                    </select>
+                    <span class="error-msg text-xs text-rose-600 mt-1 hidden">Please select a service.</span>
+                  </div>
+
+                  <!-- Preferred Date / Time -->
+                  <div>
+                    <label for="dateTime" class="block text-sm font-bold text-ink mb-2">Preferred Date & Time <span class="text-accent">*</span></label>
+                    <input type="datetime-local" id="dateTime" name="dateTime" required 
+                      class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-surface text-ink focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm">
+                    <span class="error-msg text-xs text-rose-600 mt-1 hidden">Please choose a preferred date and time.</span>
+                  </div>
+                </div>
+
+                <!-- Message / Notes -->
+                <div>
+                  <label for="message" class="block text-sm font-bold text-ink mb-2">Additional Notes / Symptoms (Optional)</label>
+                  <textarea id="message" name="message" rows="4" placeholder="Briefly describe any concerns or specific requirements..." 
+                    class="w-full px-4 py-3 rounded-xl border border-slate-200 bg-surface text-ink focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all text-sm"></textarea>
+                </div>
+
+                <!-- Submit Button -->
+                <div>
+                  <button type="submit" class="w-full py-4 px-8 rounded-xl font-heading font-bold text-white bg-gradient-to-r from-primary to-secondary shadow-lg shadow-teal-950/10 hover:opacity-95 active:scale-[0.98] transition-all text-center">
+                    Submit Appointment Request
+                  </button>
+                </div>
+
+              </form>
+
+              <!-- Inline Confirmation Box (Hidden by default) -->
+              <div id="form-confirmation" class="hidden mt-6 p-6 rounded-2xl bg-teal-50 border border-teal-200 text-center space-y-3">
+                <div class="w-12 h-12 rounded-full bg-primary text-white mx-auto flex items-center justify-center">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <h3 class="font-heading font-bold text-lg text-primary">Appointment Request Received!</h3>
+                <p id="confirmation-details" class="text-slate-600 text-sm max-w-md mx-auto"></p>
+                <p class="text-xs text-slate-500 pt-2">Thank you for choosing Apex Dental Care Demo. We will contact you shortly to confirm your booking.</p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-ink text-white pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
+        
+        <!-- Col 1: Brand Info -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-secondary text-white flex items-center justify-center font-heading font-bold text-base">
+              AD
+            </div>
+            <span class="font-heading font-bold text-lg text-white">Apex Dental Care</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Gentle dental care for a brighter smile. Providing compassionate, professional dentistry in Navrangpura, Ahmedabad.
+          </p>
+          <div class="flex items-center gap-2 pt-2 text-slate-400 text-sm">
+            <svg class="w-4 h-4 text-accent fill-current" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <span class="font-bold text-white">4.9 / 5.0</span>
+            <span>(142 Reviews)</span>
+          </div>
+        </div>
+
+        <!-- Col 2: Quick Links -->
+        <div class="space-y-4">
+          <h3 class="font-heading font-bold text-white text-base">Quick Links</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="index.html" class="text-slate-400 hover:text-secondary transition-colors">Home</a></li>
+            <li><a href="about.html" class="text-slate-400 hover:text-secondary transition-colors">About Us</a></li>
+            <li><a href="services.html" class="text-slate-400 hover:text-secondary transition-colors">Our Services</a></li>
+            <li><a href="reviews.html" class="text-slate-400 hover:text-secondary transition-colors">Patient Reviews</a></li>
+            <li><a href="contact.html" class="text-slate-400 hover:text-secondary transition-colors">Contact & Booking</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Services Summary -->
+        <div class="space-y-4">
+          <h3 class="font-heading font-bold text-white text-base">Services</h3>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li>Preventive Dentistry</li>
+            <li>Restorative Dentistry</li>
+            <li>Cosmetic Dentistry</li>
+            <li>Orthodontics</li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Hours -->
+        <div class="space-y-4">
+          <h3 class="font-heading font-bold text-white text-base">Visit Clinic</h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Navrangpura, Ahmedabad, Gujarat
+          </p>
+          <p class="text-slate-400 text-sm">
+            Mon - Sat: By Appointment / Call for Hours
+          </p>
+          <div class="pt-2">
+            <a href="contact.html" class="inline-block px-4 py-2 rounded-xl text-xs font-bold text-white bg-primary hover:bg-secondary transition-all">
+              Book Appointment
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-4">
+        <p>&copy; <span id="current-year">2025</span> Apex Dental Care Demo. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a href="contact.html" class="hover:text-slate-400 transition-colors">Privacy Policy</a>
+          <a href="contact.html" class="hover:text-slate-400 transition-colors">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <div class="fixed bottom-6 right-6 z-40">
+    <a href="contact.html" aria-label="Contact via Booking Page" class="w-14 h-14 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-xl hover:scale-110 active:scale-95 transition-all">
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+        <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- MICRO-INTERACTIONS & JAVASCRIPT -->
+  <script>
+    // 1. Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // 2. IntersectionObserver Scroll Reveal
+    document.addEventListener("DOMContentLoaded", () => {
+      const revealElements = document.querySelectorAll('.scroll-reveal');
+      
+      revealElements.forEach(el => {
+        el.classList.add('hidden-element');
+      });
+
+      const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('hidden-element');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      });
+
+      revealElements.forEach(el => {
+        observer.observe(el);
+      });
+
+      // Fallback: ensure elements are visible if observer fails or lags
+      setTimeout(() => {
+        revealElements.forEach(el => {
+          el.classList.remove('hidden-element');
+        });
+      }, 1000);
+
+      // Current Year Update
+      const yearSpan = document.getElementById('current-year');
+      if (yearSpan) {
+        yearSpan.textContent = new Date().getFullYear();
+      }
+    });
+
+    // 3. Interactive Booking Form Validation & Submission
+    const bookingForm = document.getElementById('booking-form');
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        let isValid = true;
+        const fullName = document.getElementById('fullName');
+        const phone = document.getElementById('phone');
+        const service = document.getElementById('service');
+        const dateTime = document.getElementById('dateTime');
+        const message = document.getElementById('message');
+        const confirmationBox = document.getElementById('form-confirmation');
+        const confirmationDetails = document.getElementById('confirmation-details');
+
+        // Simple validation check
+        [fullName, phone, service, dateTime].forEach(input => {
+          const errorSpan = input.nextElementSibling;
+          if (!input.value.trim()) {
+            isValid = false;
+            if (errorSpan && errorSpan.classList.contains('error-msg')) {
+              errorSpan.classList.remove('hidden');
+            }
+            input.classList.add('border-rose-500');
+          } else {
+            if (errorSpan && errorSpan.classList.contains('error-msg')) {
+              errorSpan.classList.add('hidden');
+            }
+            input.classList.remove('border-rose-500');
+          }
+        });
+
+        if (isValid) {
+          // Hide form & show confirmation summary
+          bookingForm.style.display = 'none';
+          if (confirmationBox && confirmationDetails) {
+            confirmationDetails.innerHTML = `<strong>Patient:</strong> ${fullName.value}<br><strong>Service:</strong> ${service.value}<br><strong>Preferred Date:</strong> ${new Date(dateTime.value).toLocaleString()}`;
+            confirmationBox.classList.remove('hidden');
+          }
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>
